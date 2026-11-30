@@ -135,3 +135,7 @@ Passcode: r$mKb9&W
 React_day_22_nov_28:
 https://zoom.us/rec/share/Em5OykkL8y1QsNX_Br6gH2eJiaqYgWhXUsxsRUgCPTU0lDn_5r8RXFAM2BU-w63v.67kHJaxvxT7wlP9z
 Passcode: 02Oj=H#P
+
+React_day_23_nov_30:
+https://zoom.us/rec/share/IL_Cmmyfmj6quW4DEB3qSFcG193sCesVsgFuJQSdQPs0drh8E43lDjC52o3or-BC.B8vgwaoFng1aUcVW
+Passcode: H0!W8=kG
