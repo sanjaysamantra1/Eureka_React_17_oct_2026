@@ -12,15 +12,19 @@
     "build:qa": "vite build --mode qa",
     "build:prod": "vite build --mode prod",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
+    "@apollo/client": "^4.3.9",
     "@reduxjs/toolkit": "^2.16.0",
     "awesome-snackbar": "^2.0.7",
     "axios": "^1.21.1",
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.2",
     "formik": "^2.4.9",
+    "graphql": "^16.15.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-icons": "^5.7.0",
@@ -36,10 +40,12 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.13.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.13.0",
-    "vite": "^8.3.5"
+    "vite": "^8.3.5",
+    "vitest": "^5.1.2"
   }
 }

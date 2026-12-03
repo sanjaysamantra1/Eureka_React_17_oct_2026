@@ -3,6 +3,7 @@ import { UserContext } from "../../context/UserContext"
 import Counter from "../redux/Counter";
 import ToDoList from "../redux/ToDoList";
 import UseReducerDemo from "../hooks/UseReducerDemo";
+import CountryList from "../graphql/CountryList";
 
 export default function Home() {
     /* const str = "This is Home Component..."
@@ -21,6 +22,7 @@ export default function Home() {
         {/* <div>Logged in User: {userContext.user.name}</div> */}
         {/* <Counter/> */}
         {/* <ToDoList/> */}
-        <UseReducerDemo/>
+        {/* <UseReducerDemo/> */}
+        <CountryList />
     </>
 }

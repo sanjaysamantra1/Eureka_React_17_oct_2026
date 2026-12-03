@@ -143,3 +143,7 @@ Passcode: H0!W8=kG
 React_day_24_dec_02:
 https://zoom.us/rec/share/91yh0QrMkXROvxMEwjRKWTdW4cVvsDs_9uBBFKdQVVN2XnZP3YT1TiWweKsaW7Pv.hIHr02f_Mk6y2kG3
 Passcode: #F2%vpGv
+
+React_day_25_dec_03:
+https://zoom.us/rec/share/LcrxwNAewZAZypCnMnmIiDruQKialXfIFyK7GobSnYvAN6UC8Q_tyGSo2Ttr2ebT.irQ5BhRwjOWxixql
+Passcode: q*rLTu2U
