@@ -4,6 +4,7 @@ import Counter from "../redux/Counter";
 import ToDoList from "../redux/ToDoList";
 import UseReducerDemo from "../hooks/UseReducerDemo";
 import CountryList from "../graphql/CountryList";
+import CounterDemo from "../state/CounterDemo";
 
 export default function Home() {
     /* const str = "This is Home Component..."
@@ -23,6 +24,7 @@ export default function Home() {
         {/* <Counter/> */}
         {/* <ToDoList/> */}
         {/* <UseReducerDemo/> */}
-        <CountryList />
+        {/* <CountryList /> */}
+        <CounterDemo />
     </>
 }
