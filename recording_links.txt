@@ -147,3 +147,7 @@ Passcode: #F2%vpGv
 React_day_25_dec_03:
 https://zoom.us/rec/share/LcrxwNAewZAZypCnMnmIiDruQKialXfIFyK7GobSnYvAN6UC8Q_tyGSo2Ttr2ebT.irQ5BhRwjOWxixql
 Passcode: q*rLTu2U
+
+React_day_26_dec_04:
+https://zoom.us/rec/share/gSTSTR2VM0nq8O3r4t7ZLteZYdHUbb1Tbbgf2I5XaJN0SOg-GhpB2ObeCKw5heYO.c17JwS7SG2q5PXbe
+Passcode: 5m^SdGq&
